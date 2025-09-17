@@ -1,0 +1,10 @@
+#programa9
+#viridianatorresvega
+n1=float(input("numero1:"))
+n2=float(input("numero2:"))
+n3=float(input("numero3:"))
+n4=float(input("numero4:"))
+suma=n1+n2+n3+n4
+resultado=suma**10
+print("lasumaelevadoalapotencia10es:",resultado)
+print("findelprograma")

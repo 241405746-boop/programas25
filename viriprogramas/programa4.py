@@ -1,0 +1,12 @@
+#Programa4
+#viridianatorresvega
+nombre=input("nombre")
+domicilio=input("domicilio")
+telefono=input("telefono")
+correo=input("correo")
+print("directoriocreando")
+print("nombre")
+print("domicilio")
+print("telefono")
+print("correo")
+print("findelprograma")

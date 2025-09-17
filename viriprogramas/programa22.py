@@ -1,0 +1,10 @@
+#programa22
+#viridianatorresvega
+hamburgesa=float(input("ventadehamburguesa:"))
+refresco=float(input("ventaderefrescos:"))
+cervesa=float(input("ventadecervesa:"))
+ensalada=float(input("ventadedeensaladas:"))
+postre=float(input("ventadepostre:"))
+total=hamburgesa+refresco+cervesa+ensalada+postre
+print("ventatotaldelrestaurante:",total)
+print("findelprograma")

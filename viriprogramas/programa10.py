@@ -1,0 +1,13 @@
+#programa10
+#viridianatorresvega
+a=float(input("primernumero:"))
+b=float(input("segundonumero:"))
+suma=a+b
+resta=a-b
+multiplicacion=a*b
+division=a/b
+print("suma:",suma)
+print("resta:",resta)
+print("multiplicasion:",multiplicacion)
+print("division:",division)
+print("findelprograma")

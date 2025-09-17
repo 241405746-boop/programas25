@@ -1,0 +1,10 @@
+#programa5
+#viridianatorresvega
+art1=float(input("preciodelarticulo1:"))
+art2=float(input("preciodelarticolo2:"))
+art3=float(input("precidelartyculo3:"))
+art4=float(input("preciodelarticulo4:"))
+art5=float(input("preciodelarticolo5:"))
+total=art1+art2+art3+art4+art5
+print("ventatotaldelacompra:",total)
+print("findelprograma")
